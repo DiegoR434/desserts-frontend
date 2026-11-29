@@ -8,6 +8,7 @@ los productos.
 
 ## Características
 
+
 ### Catálogo de productos
 
 -   Consulta de productos desde la API local.
